@@ -1,0 +1,11 @@
+{
+  "name": "家事の地図",
+  "short_name": "家事の地図",
+  "description": "見えない家事の可視化ボード。ふたりの家事を地図にする。",
+  "lang": "ja",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#faf7f2",
+  "icons": []
+}

@@ -1,0 +1,113 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-paper: #faf7f2;
+  --color-card: #ffffff;
+  --color-ink: #33302b;
+  --color-ink-soft: #6f6a61;
+  --color-line: #e8e2d8;
+  --color-me: #e05e41;
+  --color-me-soft: #fdeee9;
+  --color-partner: #3b82c4;
+  --color-partner-soft: #e9f2fa;
+  --color-us: #3f9b63;
+  --color-us-soft: #eaf5ee;
+  --color-nobody: #8a8378;
+  --color-nobody-soft: #f0eee9;
+  --color-accent: #d9832b;
+}
+
+html,
+body {
+  height: 100%;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', system-ui,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.94) translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes rise-in {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-10vh) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(105vh) rotate(720deg);
+    opacity: 0.6;
+  }
+}
+
+@keyframes stamp-pop {
+  0% {
+    transform: scale(0);
+  }
+  70% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.anim-pop-in {
+  animation: pop-in 0.24s ease-out both;
+}
+
+.anim-rise {
+  animation: rise-in 0.4s ease-out both;
+}
+
+.anim-rise-1 {
+  animation: rise-in 0.4s ease-out 0.08s both;
+}
+
+.anim-rise-2 {
+  animation: rise-in 0.4s ease-out 0.16s both;
+}
+
+.anim-rise-3 {
+  animation: rise-in 0.4s ease-out 0.24s both;
+}
+
+.anim-stamp {
+  animation: stamp-pop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.confetti-piece {
+  position: fixed;
+  top: 0;
+  width: 8px;
+  height: 12px;
+  border-radius: 2px;
+  animation: confetti-fall 1.6s ease-in both;
+  pointer-events: none;
+  z-index: 50;
+}
